@@ -18,6 +18,13 @@ Three individual exams, one per module, graded pass/fail by an external examiner
 | Emne 2 | Agile | November 2026 | **Cinema seat reservation**: vanilla JavaScript MVC with QUnit tests, plus written answers on user stories, Definition of Done, standups and retrospectives. Passed. [Live](https://malinfossum.github.io/intro-exams/Emne%202/kino/) · [Code](https://github.com/malinfossum/intro-exams/tree/main/Emne%202/kino) |
 | Emne 3 | C# / .NET | January 2027 | Not yet |
 
+## GET Prepared: team projects
+
+Full-stack projects built as a team, each with a database, an API and a frontend.
+
+- **Nordpolen Logistikk**: an internal tool with a Christmas theme, built by a team of three in one week in December 2026. Register children, log good and bad events worth -10 to 10 points, derive each child's status from the score in the backend, and approve wishes only for children at 0 points or more. ASP.NET Core Minimal APIs with Dapper and PostgreSQL, Vue 3 with TypeScript, and xUnit tests for the business rules. I opened 17 of the 34 merged pull requests, among them the shared frontend frame, the children list, the event form, the dashboard and the wish list, and reviewed 15 of my teammates' pull requests. [Live](https://npl.haugestol.com/) · [Repo](https://github.com/shift-primal/nordpolen-logistikk)
+- **Funn**: a small marketplace app, built by a team of five in August 2026. Post an item for sale, browse and search the listings, filter by category and price, and open a listing for details. Vanilla JavaScript with an MVC structure, built by Vite, on an Express API with PostgreSQL. I opened 11 of the 22 merged pull requests, among them the accessibility pass, routing that gives every screen its own address and the brand identity, and reviewed 8 of my teammates' pull requests. [Repo](https://github.com/funn-team/funn)
+
 ## GET Prepared: frontend
 
 Single Page Applications with Vue, the Vue module of the Fagskole frontend course, from November 2026. In progress.
