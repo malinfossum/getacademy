@@ -1,9 +1,9 @@
 # Get Academy: Coursework
 
-A record of my coursework at GET Academy, from my first HTML page to C# and backend development. Each module or project lives in its own repository. Three tracks:
+A record of my coursework at GET Academy, from my first HTML page to C#, backend development and Vue. Each module or project lives in its own repository. Three tracks:
 
-- **Start IT.** The intro programme: HTML and CSS, JavaScript, then C#. Finished June 2026. Archived and read-only, kept as a learning trail.
-- **GET Prepared.** The backend-first programme, August 2026 to January 2027. The backend course finished in October 2026 and the Vue frontend module in December 2026.
+- **Start IT.** The intro program: HTML and CSS, JavaScript, then C#. Finished June 2026. Archived and read-only, kept as a learning trail.
+- **GET Prepared.** The backend-first program, August 2026 to January 2027. The backend course finished in October 2026. The Vue frontend module runs from November 2026 to January 2027.
 - **Fagskole Intro.** The accredited exam track at Fagskolen GET Academy, covering the same three modules. Autumn 2026 to January 2027.
 
 For my own projects, see my [profile](https://github.com/malinfossum) and [portfolio](https://malinfossum.github.io/portfolio/).
@@ -27,7 +27,7 @@ Full-stack projects built as a team, each with a database, an API and a frontend
 
 ## GET Prepared: frontend
 
-Single Page Applications with Vue, the Vue module of the Fagskole frontend course, November to December 2026. Finished. The repository is archived and read-only.
+Single Page Applications with Vue, the Vue module of the Fagskole frontend course, November 2026 to January 2027. The repository is archived and read-only.
 
 - **Frontend course**: my work for the Vue module. Week 1 exercises: reactivity with `ref`, template syntax, directives, components with props and emits, slots and component tests with Vitest. Week 3: a Pinia store with store and component tests, and a dependency swapped out behind a small contract. Week 4: Nuxt with file-based routing, server API routes and SQLite. Week 6: the same book list in React (components, React Router, `useReducer`) and Angular (signals and an injected service). [Repo](https://github.com/malinfossum/frontend-course)
 
