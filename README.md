@@ -18,6 +18,12 @@ Three individual exams, one per module, graded pass/fail by an external examiner
 | Emne 2 | Agile | November 2026 | **Cinema seat reservation**: vanilla JavaScript MVC with QUnit tests, plus written answers on user stories, Definition of Done, standups and retrospectives. Passed. [Live](https://malinfossum.github.io/intro-exams/Emne%202/kino/) · [Code](https://github.com/malinfossum/intro-exams/tree/main/Emne%202/kino) |
 | Emne 3 | C# / .NET | January 2027 | Not yet |
 
+## GET Prepared: team projects
+
+Full-stack projects built as a team, one vertical slice at a time from database to UI.
+
+- **Nordpolen Logistikk**: an internal tool with a Christmas theme, built by a team of three in one week in December 2026. Register children, log good and bad events worth -10 to 10 points, derive each child's status from the score in the backend, and approve wishes only for children at 0 points or more. ASP.NET Core Minimal APIs with Dapper and PostgreSQL, Vue 3 with TypeScript, and xUnit tests for the business rules. I opened 17 of the 34 merged pull requests, among them the children list, the event form, the dashboard and the wish list, and reviewed 15 of my teammates' pull requests. [Repo](https://github.com/shift-primal/nordpolen-logistikk)
+
 ## GET Prepared: frontend
 
 Single Page Applications with Vue, the Vue module of the Fagskole frontend course, from November 2026. In progress.
