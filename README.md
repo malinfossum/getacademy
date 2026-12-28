@@ -6,7 +6,7 @@ A record of my coursework at GET Academy, from my first HTML page to C#, backend
 - **GET Prepared.** The backend-first program, August 2026 to January 2027. The backend course finished in October 2026. The Vue frontend module runs from November 2026 to January 2027.
 - **Fagskole Intro.** The accredited exam track at Fagskolen GET Academy, covering the same three modules. Autumn 2026 to January 2027.
 
-For my own projects, see my [profile](https://github.com/malinfossum) and [portfolio](https://malinfossum.github.io/portfolio/).
+For my own projects, see my [profile](https://github.com/malinfossum).
 
 ## Fagskole Intro: exams
 
