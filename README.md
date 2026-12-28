@@ -78,9 +78,9 @@ Backend Light, ten weeks from August to October 2026. Finished. Both repositorie
 
 ### C#: Practice & exercises (Emne 3)
 
-- **String Toolkit**: string manipulation menu; pair programming with Kristian. [Repo](https://github.com/malinfossum/string-toolkit)
+- **String Toolkit**: string manipulation menu; pair programming with a classmate. [Repo](https://github.com/malinfossum/string-toolkit)
 - **Rock Paper Scissors**: multi-project MVC with NUnit tests. [Repo](https://github.com/malinfossum/rock-paper-scissors)
-- **Car Dealership**: objects, lists, ownership transfer; pair programming with Hans-Oskar. [Repo](https://github.com/malinfossum/car-dealership)
+- **Car Dealership**: objects, lists, ownership transfer; pair programming with a classmate. [Repo](https://github.com/malinfossum/car-dealership)
 - **Online Bank**: console banking (view balance, deposit, transfer); separation of concerns. [Repo](https://github.com/malinfossum/online-bank)
 - **DangerBug**: classifies insects as dangerous, a nuisance or harmless; OOP + inheritance. [Repo](https://github.com/malinfossum/dangerbug)
 - **Buggy Inventory System**: a debugging exercise with 20 logical bugs found, fixed and documented. [Repo](https://github.com/malinfossum/buggy-inventory-system)
